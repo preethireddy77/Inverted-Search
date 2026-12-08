@@ -1,0 +1,17 @@
+# Index no ;
+Word ; file_count ; file_name ; word_count #
+
+# 0 ;
+apple ; 3 ; file3.txt ; 3 ; file2.txt ; 3 ; file1.txt ; 6 #
+
+# 1 ;
+banana ; 2 ; file2.txt ; 3 ; file1.txt ; 3 #
+
+# 6 ;
+grapes ; 2 ; file3.txt ; 3 ; file2.txt ; 3 #
+
+# 12 ;
+mango ; 2 ; file2.txt ; 3 ; file1.txt ; 3 #
+
+# 14 ;
+orange ; 2 ; file3.txt ; 3 ; file1.txt ; 3 #
